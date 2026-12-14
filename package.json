@@ -1,0 +1,27 @@
+{
+  "name": "xstate-analytics",
+  "version": "2.2.0",
+  "private": true,
+  "description": "The website analytics script for xstate, the business email service. Served at https://api.xstate.com/js/xstate.js.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://xstate.com/docs/analytics",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xstate-app/analytics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xstate-app/analytics/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/xstate.test.mjs",
+    "check": "node scripts/build.mjs --check && node --test test/xstate.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
